@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": "demo-student-asha",
+      "fullName": "Asha Reddy",
+      "email": "asha.student@edubridge.edu",
+      "passwordHash": "93c3fd7ac4b674582cc99e7ede36fd04:574f39e1d8bc85fb9ad1dc678e085ff2b9f1080ac3168f7b661e98f0f4a55d74da760760b9a750860f8b9198b8ff257826087e5386a9b598d9fd5be3c9d67051",
+      "gradeLevel": "High School",
+      "preferredLanguage": "Telugu",
+      "schoolOrCommunity": "Zilla Parishad High School, Warangal",
+      "learningGoal": "Master STEM concepts in Telugu and English",
+      "createdAt": "2026-11-19T13:03:08.182Z"
+    }
+  ],
+  "activitiesByUser": {
+    "demo-student-asha": [
+      {
+        "module": "study-assistant",
+        "title": "hey",
+        "detail": "High School level",
+        "language": "English",
+        "id": "1795698392714-l4qn8",
+        "timestamp": "2026-11-26T13:06:32.714Z"
+      },
+      {
+        "module": "study-assistant",
+        "title": "hi",
+        "detail": "High School level",
+        "language": "Telugu",
+        "id": "1795698244944-h1n44",
+        "timestamp": "2026-11-26T13:04:04.944Z"
+      },
+      {
+        "id": "demo-act-1",
+        "module": "quiz-generator",
+        "title": "Photosynthesis & Plant Biology Quiz",
+        "detail": "Scored 4/5",
+        "language": "English",
+        "timestamp": "2026-11-26T11:03:08.182Z",
+        "score": 4,
+        "totalQuestions": 5
+      },
+      {
+        "id": "demo-act-2",
+        "module": "concept-simplifier",
+        "title": "Newton's Laws of Motion",
+        "detail": "Beginner level",
+        "language": "Telugu",
+        "timestamp": "2026-11-26T08:03:08.182Z"
+      },
+      {
+        "id": "demo-act-3",
+        "module": "study-assistant",
+        "title": "How do quadratic equations model projectile paths?",
+        "detail": "High School level",
+        "language": "English",
+        "timestamp": "2026-11-25T11:03:08.182Z"
+      },
+      {
+        "id": "demo-act-4",
+        "module": "language-support",
+        "title": "Mitochondria",
+        "detail": "Explained in Telugu",
+        "language": "Telugu",
+        "timestamp": "2026-11-24T13:03:08.182Z"
+      },
+      {
+        "id": "demo-act-5",
+        "module": "quiz-generator",
+        "title": "Electricity & Ohm’s Law Quiz",
+        "detail": "Scored 5/5",
+        "language": "Telugu",
+        "timestamp": "2026-11-23T13:03:08.182Z",
+        "score": 5,
+        "totalQuestions": 5
+      }
+    ]
+  }
+}

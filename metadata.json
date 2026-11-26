@@ -1,0 +1,6 @@
+{
+  "name": "EduBridge AI",
+  "description": "An inclusive, multilingual AI learning companion helping students overcome language barriers, study PDFs, simplify complex concepts, and practice with AI-generated quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
